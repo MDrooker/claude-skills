@@ -1,0 +1,15 @@
+{
+  "name": "mdrooker-skills",
+  "owner": {
+    "name": "MDrooker",
+    "url": "https://github.com/MDrooker"
+  },
+  "plugins": [
+    {
+      "name": "react-native-qa-review",
+      "source": "./plugins/react-native-qa-review",
+      "description": "Systematic QA review skill for React Native / Expo apps covering architecture, performance, styling, state, accessibility, platform differences, and more.",
+      "version": "1.0.0"
+    }
+  ]
+}

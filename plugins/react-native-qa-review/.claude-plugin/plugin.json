@@ -1,0 +1,9 @@
+{
+  "name": "react-native-qa-review",
+  "description": "Systematic QA review skill for React Native / Expo apps covering architecture, performance, styling, state management, accessibility, platform differences, keyboard handling, navigation, memory leaks, error states, type safety, animation, and security.",
+  "version": "1.0.0",
+  "author": {
+    "name": "MDrooker",
+    "url": "https://github.com/MDrooker"
+  }
+}
